@@ -4099,6 +4099,13 @@ projects:
     tags:
       - dev
       - console
+  - name: claude-node
+    repo_url: https://github.com/claw-army/claude-node
+    date_added: 2026-03-25
+    desc: Python library that drives Claude Code CLI as a long-lived subprocess via stream-json for persistent AI assistant sessions.
+    tags:
+      - dev
+      - console
   - name: Cython
     repo_url: https://github.com/cython/cython
     home_url: https://cython.org/
